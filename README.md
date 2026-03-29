@@ -30,6 +30,7 @@ pip install requests matplotlib
 python main.py (kendi proje dosyanızı)
 
 --> Program her 5 saniyede bir veri çeker ve grafiği günceller.
+
 --> Son 10 veri noktası gösterilir ve fiyat değerleri üstlerinde yazılıdır.
 
 ##Notlar
