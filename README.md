@@ -6,12 +6,17 @@ Genel Bakış
 Bu Python projesi, Bitcoin (BTC) ve Ethereum (ETH) fiyatlarını gerçek zamanlı olarak CoinGecko API’den çekerek canlı animasyonlu çizgi grafik ile görselleştirir.
 
 ## Özellikler
-CoinGecko API üzerinden gerçek zamanlı BTC ve ETH fiyatları
-Her 5 saniyede güncellenen animasyonlu çizgi grafik
-Son 10 veri noktasını gösterir
-Her veri noktasının üstünde fiyat etiketi bulunur
-Zaman ekseni düzgün formatlanmış ve grid ile okunabilir
-Renkler: BTC turuncu, ETH mor
+CoinGecko API üzerinden gerçek zamanlı BTC ve ETH fiyatları,
+
+Her 5 saniyede güncellenen animasyonlu çizgi grafik,
+
+Son 10 veri noktasını gösterir,
+
+Her veri noktasının üstünde fiyat etiketi bulunur,
+
+Zaman ekseni düzgün formatlanmış ve grid ile okunabilir,
+
+Renkler: BTC turuncu, ETH mor renkle gösterilir
 
 ## Kullanılan Teknolojiler
 | Teknoloji  | Kullanım Amacı                      |
