@@ -22,14 +22,15 @@ Renkler: BTC turuncu, ETH mor
 | matplotlib | Canlı animasyonlu grafik oluşturmak |
 
 
-##Kurulum ve Çalıştırma
-#Gerekli kütüphaneleri yükleyin:
+## Kurulum ve Çalıştırma
+## Gerekli kütüphaneleri yükleyin:
 pip install requests matplotlib
 
-#Python dosyasını çalıştırın:
-python crypto_live_graph.py
-Program her 5 saniyede bir veri çeker ve grafiği günceller.
-Son 10 veri noktası gösterilir ve fiyat değerleri üstlerinde yazılıdır.
+## Python dosyasını çalıştırın:
+python main.py (kendi proje dosyanızı)
+
+--> Program her 5 saniyede bir veri çeker ve grafiği günceller.
+--> Son 10 veri noktası gösterilir ve fiyat değerleri üstlerinde yazılıdır.
 
 ##Notlar
 Eğer data.csv yoksa, program otomatik oluşturur.
