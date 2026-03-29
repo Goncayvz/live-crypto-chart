@@ -33,7 +33,7 @@ python main.py (kendi proje dosyanızı)
 
 --> Son 10 veri noktası gösterilir ve fiyat değerleri üstlerinde yazılıdır.
 
-##Notlar
+## Notlar
 Eğer data.csv yoksa, program otomatik oluşturur.
 Proje, veri çekme, işleme ve görselleştirme işlemlerini canlı ve otomatik olarak gösterir.
 İleri seviye geliştirmeler eklenebilir:
